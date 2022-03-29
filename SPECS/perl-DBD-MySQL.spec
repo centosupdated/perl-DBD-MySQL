@@ -1,6 +1,6 @@
 Name:           perl-DBD-MySQL
 Version:        4.046
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        A MySQL interface for Perl
 Group:          Development/Libraries
 License:        GPL+ or Artistic
@@ -73,6 +73,9 @@ find %{buildroot} -type f -name '*.bs' -empty -delete
 %{_mandir}/man3/*.3*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 4.046-3
+- Rebuild with enable hardening (bug #1636329)
+
 * Mon Feb 19 2018 Jitka Plesnikova <jplesnik@redhat.com> - 4.046-2
 - Add build-require gcc
 
